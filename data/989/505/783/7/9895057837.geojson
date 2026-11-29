@@ -9,6 +9,18 @@
     "geom:bbox":"-63.09452,18.02882,-63.09452,18.02882",
     "geom:latitude":18.02882,
     "geom:longitude":-63.09452,
+    "gn:asciiname":"Pelikan Key",
+    "gn:country_code":"SX",
+    "gn:dem":22,
+    "gn:elevation":0,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11903772,
+    "gn:latitude":18.02882,
+    "gn:longitude":-63.09452,
+    "gn:modification_date":"2018-08-01",
+    "gn:name":"Pelikan Key",
+    "gn:timezone":"America/Lower_Princes",
     "iso:country":"SX",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85678229 (Sint Maarten), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11903772: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11903772"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895057837,
-    "wof:lastmodified":1795735265,
+    "wof:lastmodified":1795933162,
     "wof:name":"Pelikan Key",
     "wof:parent_id":85678229,
     "wof:placetype":"locality",

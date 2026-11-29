@@ -9,6 +9,17 @@
     "geom:bbox":"-63.06041,18.03517,-63.06041,18.03517",
     "geom:latitude":18.03517,
     "geom:longitude":-63.06041,
+    "gn:asciiname":"Phillipsburg",
+    "gn:country_code":"SX",
+    "gn:dem":1,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13535831,
+    "gn:latitude":18.03517,
+    "gn:longitude":-63.06041,
+    "gn:modification_date":"2025-11-14",
+    "gn:name":"Phillipsburg",
+    "gn:timezone":"America/Lower_Princes",
     "iso:country":"SX",
     "mailwoman:sources":[
         {
@@ -29,6 +40,11 @@
         {
             "citation":"The hierarchy of WOF region 85678229 (Sint Maarten), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13535831: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13535831"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +69,7 @@
         }
     ],
     "wof:id":9895057838,
-    "wof:lastmodified":1795735265,
+    "wof:lastmodified":1795933162,
     "wof:name":"Phillipsburg",
     "wof:parent_id":85678229,
     "wof:placetype":"locality",
